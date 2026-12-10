@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Web Developers: equipo de estudiantes de Ingeniería en Sistemas Computacionales del ITESI. Desarrollo web, redes, hardware e IoT.">
+  <title>Web Developers | Equipo de desarrollo</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Cinzel:wght@600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/equipo.css">
+</head>
+<body>
+
+  <a class="skip_link" href="#equipo">Saltar al equipo</a>
+
+  <!-- ==================== BLOQUE: ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="site_header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav_logo">Web Developers</a>
+      <ul class="nav_menu">
+        <li><a href="#equipo">Equipo</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==================== BLOQUE: HERO ==================== -->
+    <section class="hero container" id="inicio">
+      <div class="hero_text">
+        <h1 class="hero_title">Web<br>Developers</h1>
+        <p class="hero_lead">
+          Somos tres estudiantes de Ingeniería en Sistemas Computacionales del ITESI.
+          Hacemos páginas web, configuramos redes y conectamos hardware a internet.
+        </p>
+        <a href="#equipo" class="btn btn_primary">Conoce al equipo</a>
+      </div>
+
+      <figure class="topology" aria-label="Diagrama del equipo: tres integrantes conectados entre sí">
+        <svg viewBox="0 10 420 370" role="img" aria-labelledby="topology_title">
+          <title id="topology_title">Red con tres nodos: Víctor, Elías y Kenia</title>
+          <g class="topology_links">
+            <path id="link_ve" d="M110 290 L310 290"/>
+            <path id="link_vk" d="M110 290 L210 110"/>
+            <path id="link_ek" d="M310 290 L210 110"/>
+          </g>
+          <g class="topology_packets" aria-hidden="true">
+            <circle r="5" class="packet packet_victor"><animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#link_ve"/></animateMotion></circle>
+            <circle r="5" class="packet packet_elias"><animateMotion dur="3.6s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#link_ek"/></animateMotion></circle>
+            <circle r="5" class="packet packet_kenia"><animateMotion dur="2.8s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#link_vk"/></animateMotion></circle>
+          </g>
+          <a href="#kenia" class="node node_kenia" data-member="kenia">
+            <circle cx="210" cy="110" r="52"/>
+            <text x="210" y="118">KR</text>
+            <text x="210" y="40" class="node_label">Kenia</text>
+          </a>
+          <a href="#victor" class="node node_victor" data-member="victor">
+            <circle cx="110" cy="290" r="52"/>
+            <text x="110" y="298">VR</text>
+            <text x="110" y="370" class="node_label">Víctor</text>
+          </a>
+          <a href="#elias" class="node node_elias" data-member="elias">
+            <circle cx="310" cy="290" r="52"/>
+            <text x="310" y="298">EG</text>
+            <text x="310" y="370" class="node_label">Elías</text>
+          </a>
+        </svg>
+      </figure>
+    </section>
+
+    <!-- ==================== BLOQUE: EQUIPO ==================== -->
+    <section class="section container" id="equipo">
+      <h2 class="section_title">El equipo</h2>
+      <p class="section_lead">Cada portafolio tiene el estilo de quien lo hizo. Entra al que te interese.</p>
+
+      <div class="members">
+
+        <article class="member member_victor" id="victor">
+          <div class="member_cover">
+            <img src="victor/assets/img/foto-perfil.webp" alt="Foto de Víctor Fabián Ramírez Gómez" width="400" height="400" class="member_photo">
+          </div>
+          <div class="member_body">
+            <h3 class="member_name">Víctor Fabián Ramírez Gómez</h3>
+            <p class="member_role">Redes, hardware e IoT</p>
+            <p>Conecta sensores, redes y páginas web para resolver problemas cotidianos, con ESP32, Python y JavaScript.</p>
+            <h4 class="member_subtitle">Proyectos</h4>
+            <ul class="member_projects">
+              <li>Monitoreo de plantas</li>
+              <li>Monitor de nivel de tinaco</li>
+              <li>Página web de ventas</li>
+            </ul>
+            <a href="victor/" class="btn member_btn">Ver portafolio de Víctor</a>
+          </div>
+        </article>
+
+        <article class="member member_elias" id="elias">
+          <div class="member_cover">
+            <img src="elias/assets/foto-elias.jpg" alt="Foto de Elías Rafael González Almazán" width="520" height="743" class="member_photo">
+          </div>
+          <div class="member_body">
+            <h3 class="member_name">Elías Rafael González Almazán</h3>
+            <p class="member_role">Redes y ciberseguridad</p>
+            <p>Le apasionan las redes y quiere especializarse en ciberseguridad. Montó una nube en OpenStack.</p>
+            <h4 class="member_subtitle">Proyectos</h4>
+            <ul class="member_projects">
+              <li>MycoPred</li>
+              <li>Nube en OpenStack</li>
+              <li>Dispositivos de red seguros</li>
+            </ul>
+            <a href="elias/" class="btn member_btn">Ver portafolio de Elías</a>
+          </div>
+        </article>
+
+        <article class="member member_kenia" id="kenia">
+          <div class="member_cover">
+            <span class="member_monogram" aria-hidden="true">K/R.</span>
+            <img src="kenia/assets/img/foto-kenia.webp" alt="Foto de Kenia Daniela Ramírez Peña" width="400" height="400" class="member_photo">
+          </div>
+          <div class="member_body">
+            <h3 class="member_name">Kenia Daniela Ramírez Peña</h3>
+            <p class="member_role">Desarrollo full stack</p>
+            <p>Desarrolla sistemas web que digitalizan procesos de control y calidad, con PHP y MySQL.</p>
+            <h4 class="member_subtitle">Proyectos</h4>
+            <ul class="member_projects">
+              <li>Controlix</li>
+              <li>IT Ticket System</li>
+              <li>Network Lab</li>
+            </ul>
+            <a href="kenia/" class="btn member_btn">Ver portafolio de Kenia</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== BLOQUE: HABILIDADES DEL EQUIPO ==================== -->
+    <section class="section container" id="habilidades">
+      <h2 class="section_title">Lo que sabemos hacer</h2>
+      <p class="section_lead">Juntos cubrimos desde el cable de red hasta la base de datos.</p>
+
+      <div class="table_wrap" tabindex="0" role="region" aria-label="Tabla de habilidades por integrante">
+        <table class="skills_table">
+          <thead>
+            <tr>
+              <th scope="col">Área</th>
+              <th scope="col" class="col_victor">Víctor</th>
+              <th scope="col" class="col_elias">Elías</th>
+              <th scope="col" class="col_kenia">Kenia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Desarrollo web</th>
+              <td>HTML, CSS, JavaScript</td>
+              <td>HTML, CSS</td>
+              <td>HTML, CSS, JavaScript, PHP</td>
+            </tr>
+            <tr>
+              <th scope="row">Redes</th>
+              <td>Configuración de redes, Wi-Fi</td>
+              <td>Packet Tracer, SSH, VTY</td>
+              <td>TCP/IP, subnetting, VLAN</td>
+            </tr>
+            <tr>
+              <th scope="row">Bases de datos</th>
+              <td class="empty">—</td>
+              <td>MariaDB</td>
+              <td>MySQL, modelado relacional</td>
+            </tr>
+            <tr>
+              <th scope="row">Hardware e IoT</th>
+              <td>ESP32, sensores DHT22 y ultrasónico</td>
+              <td>Logisim, Proteus</td>
+              <td class="empty">—</td>
+            </tr>
+            <tr>
+              <th scope="row">Nube y sistemas</th>
+              <td class="empty">—</td>
+              <td>OpenStack, Linux</td>
+              <td>XAMPP</td>
+            </tr>
+            <tr>
+              <th scope="row">Programación</th>
+              <td>Python, C++ (Arduino)</td>
+              <td>Python, C#</td>
+              <td>JavaScript, PHP, SQL</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== BLOQUE: CONTACTO ==================== -->
+    <section class="section container" id="contacto">
+      <h2 class="section_title">Contacto</h2>
+      <p class="section_lead">¿Tienes un proyecto o una vacante? Escríbele directamente a quien te interese.</p>
+      <ul class="contact_list">
+        <li class="contact_victor"><span>Víctor</span><a href="mailto:fabian_gomez2@live.com.mx">fabian_gomez2@live.com.mx</a></li>
+        <li class="contact_elias"><span>Elías</span><a href="mailto:eliasgonzalez3103@gmail.com">eliasgonzalez3103@gmail.com</a></li>
+        <li class="contact_kenia"><span>Kenia</span><a href="mailto:keniadanielarp@gmail.com">keniadanielarp@gmail.com</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ==================== BLOQUE: PIE DE PÁGINA ==================== -->
+  <footer class="site_footer">
+    <p>&copy; <span id="current_year"></span> Web Developers. Ingeniería en Sistemas Computacionales, ITESI.</p>
+  </footer>
+
+  <script src="js/equipo.js"></script>
+</body>
+</html>
