@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Kenia Ramirez, Ingeniera en Sistemas Computacionales y desarrolladora web.">
+  <title>Kenia Ramírez | Desarrolladora Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="team_back" href="../">Volver al equipo Web Developers</a>
+<div id="progress" aria-hidden="true"></div><canvas id="forge" aria-hidden="true"></canvas>
+<div id="intro" aria-hidden="true"><div class="intro_mark">K<span>/</span>R.</div><p>FORGED IN CODE</p><div class="intro_bar"></div></div>
+
+  <!-- ==================== BLOQUE: ENCABEZADO / NAVEGACIÓN ==================== -->
+  <header class="site_header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="nav_logo">K<span>/</span>R.</a>
+      <button class="nav_toggle" id="nav_toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav_menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav_menu" id="nav_menu">
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  <button id="motion" type="button" aria-pressed="false">Pausar efectos</button></header>
+
+  <main>
+
+    <!-- ==================== BLOQUE: HERO ==================== -->
+    <section class="hero container" id="inicio">
+      <p class="hero_tag">01 // FORGED IN CODE</p>
+      <h1 class="hero_name">Kenia Daniela <span>Ramírez Peña.</span></h1>
+      <h2 class="hero_title">Ingeniera en Sistemas Computacionales · Desarrolladora Full Stack</h2>
+      <p class="hero_value">
+        Desarrollo sistemas web que digitalizan procesos de control y calidad,
+        usando HTML, CSS, JavaScript, PHP y MySQL.
+      </p>
+      <p class="manifesto">CODE. CREATE. BREAK THE LIMITS.</p><div class="hero_actions">
+        <a href="docs/cv.pdf" class="btn btn_primary" download>Descargar CV (PDF)</a>
+        <a href="#contacto" class="btn btn_secondary">Contactar</a>
+        <a href="https://github.com/keniadanielarp" class="btn btn_ghost" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>HTML / CSS / JAVASCRIPT / PHP / SQL / GIT / SYSTEMS ENGINEERING / HTML / CSS / JAVASCRIPT / PHP / SQL / GIT / SYSTEMS ENGINEERING / </div></div>
+    <!-- ==================== BLOQUE: PROYECTOS ==================== -->
+    <section class="section container" id="proyectos">
+      <h2 class="section_title">Proyectos.</h2><p class="section_kicker">SELECTED WORK / TRACKLIST</p>
+      <div class="projects_grid">
+
+        <article class="project_card">
+          
+          <div class="project_body">
+            <h3 class="project_title">Controlix</h3><div class="mini_demo"><label for="inspection">Demo conceptual · ciclo de inspección</label><select id="inspection"><option>Pendiente</option><option>En inspección</option><option>Reinspección</option><option>Aceptada</option></select><output id="inspection_out">Estado: Pendiente</output></div>
+            <p class="project_desc">
+              Sistema web para gestionar órdenes de compra (PO), asignar inspecciones,
+              registrar defectos y dar seguimiento a reinspecciones hasta su aceptación.
+            </p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>PHP</li><li>MySQL</li>
+            </ul>
+            <div class="project_links">
+              <span class="pending">Repositorio por confirmar</span>
+              <button class="link_btn" data-modal="modal_controlix">Ver detalle</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project_card">
+          
+          <div class="project_body">
+            <h3 class="project_title">IT Ticket System</h3><div class="mini_demo"><label for="ticket">Demo conceptual · prioridad</label><select id="ticket"><option>Normal</option><option>Alta</option><option>Crítica</option></select><output id="ticket_out">Prioridad: Normal</output></div>
+            <p class="project_desc">Proyecto académico para organizar el registro y seguimiento de incidencias de equipos y servicios tecnológicos.</p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>Gestión de incidencias</li><li>Proyecto académico</li>
+            </ul>
+            <div class="project_links">
+              <span class="pending">Repositorio por confirmar</span>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project_card">
+          
+          <div class="project_body">
+            <h3 class="project_title">Network Lab</h3><div class="mini_demo"><label for="network">Demo conceptual · segmentación</label><select id="network"><option>/24</option><option>/26</option><option>/28</option></select><output id="network_out">254 hosts utilizables</output></div>
+            <p class="project_desc">Colección de prácticas académicas de segmentación, direccionamiento y configuración de redes.</p>
+            <ul class="badges" aria-label="Tecnologías">
+              <li>VLAN</li><li>VLSM</li><li>ACL</li><li>Packet Tracer</li>
+            </ul>
+            <div class="project_links">
+              <span class="pending">Repositorio por confirmar</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ==================== BLOQUE: HABILIDADES ==================== -->
+    <section class="section container" id="habilidades">
+      <h2 class="section_title">Stack tecnológico</h2>
+      <div class="skills_grid">
+        <article class="skill_group">
+          <h3>Lenguajes</h3>
+          <ul class="badges"><li>JavaScript</li><li>PHP</li><li>SQL</li></ul>
+        </article>
+        <article class="skill_group">
+          <h3>Desarrollo Web</h3>
+          <ul class="badges"><li>HTML5</li><li>CSS3</li><li>Diseño responsivo</li></ul>
+        </article>
+        <article class="skill_group">
+          <h3>Bases de Datos</h3>
+          <ul class="badges"><li>MySQL</li><li>Modelado relacional</li></ul>
+        </article>
+        <article class="skill_group">
+          <h3>Redes</h3>
+          <ul class="badges"><li>TCP/IP</li><li>Subnetting</li><li>Cisco Packet Tracer</li></ul>
+        </article>
+        <article class="skill_group">
+          <h3>Herramientas</h3>
+          <ul class="badges"><li>Git</li><li>GitHub</li><li>VS Code</li><li>XAMPP</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== BLOQUE: TRAYECTORIA ==================== -->
+    <section class="section container" id="trayectoria">
+      <h2 class="section_title">Trayectoria y formación</h2>
+      <ol class="timeline">
+        <li class="timeline_item">
+          <span class="timeline_date">FORMACIÓN ACADÉMICA</span>
+          <h3>Ingeniería en Sistemas Computacionales</h3>
+          <p>ITESI · Especialidad en Redes</p>
+        </li>
+        
+        
+      </ol>
+    </section>
+
+    <!-- ==================== BLOQUE: CONTACTO ==================== -->
+    <section class="section container" id="contacto">
+      <h2 class="section_title">Contacto</h2>
+      <div class="contact_wrap">
+        <form class="contact_form" id="contact_form" novalidate>
+          <div class="form_field">
+            <label for="contact_name">Nombre</label>
+            <input type="text" id="contact_name" name="name" autocomplete="name">
+            <small class="form_error" id="error_name"></small>
+          </div>
+          <div class="form_field">
+            <label for="contact_email">Correo electrónico</label>
+            <input type="email" id="contact_email" name="email" autocomplete="email">
+            <small class="form_error" id="error_email"></small>
+          </div>
+          <div class="form_field">
+            <label for="contact_message">Mensaje</label>
+            <textarea id="contact_message" name="message" rows="5"></textarea>
+            <small class="form_error" id="error_message"></small>
+          </div>
+          <button type="submit" class="btn btn_primary">Abrir correo para enviar</button>
+          <p class="form_status" id="form_status" role="status"></p>
+        </form>
+
+        <ul class="contact_links">
+          <li><a href="mailto:keniadanielarp@gmail.com">keniadanielarp@gmail.com</a></li>
+          <li><a href="https://github.com/keniadanielarp" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/kennia-daniela-ram%C3%ADrez-pe%C3%B1a-867109255" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== BLOQUE: PIE DE PÁGINA ==================== -->
+  <footer class="site_footer">
+    <p>&copy; <span id="current_year"></span> Kenia Daniela Ramírez Peña. Hecho con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <!-- ==================== BLOQUE: MODAL DETALLE CONTROLIX ==================== -->
+  <dialog class="modal" id="modal_controlix" aria-labelledby="modal_controlix_title">
+    <button class="modal_close" aria-label="Cerrar">&times;</button>
+    <h2 id="modal_controlix_title">Controlix · Detalle técnico</h2>
+
+    <h3>Arquitectura</h3>
+    <p>
+      Frontend en HTML, CSS y JavaScript que consume un backend en PHP conectado a MySQL.
+      El acceso se controla por roles: administrador, administrador sin módulo de usuarios
+      e inspector con interfaz propia (iniciar/finalizar PO, registrar resultados y validaciones).
+    </p>
+
+    <h3>Retos técnicos</h3>
+    <ul>
+      <li>Modelar el ciclo de inspección → defecto → reinspección hasta que la PO se acepta.</li>
+      <li>Borrado lógico de usuarios para conservar el historial.</li>
+      <li>Validaciones por cada inspección, incluidas las reinspecciones.</li>
+    </ul>
+
+    <h3>Resultados</h3>
+    <ul>
+      <li>Diseño orientado a centralizar el seguimiento de órdenes e inspecciones. Métricas de impacto pendientes de validación.</li>
+    </ul>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
