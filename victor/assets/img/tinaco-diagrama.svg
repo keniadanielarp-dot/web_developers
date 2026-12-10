@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="t d">
+<title id="t">Diagrama del monitor de nivel de tinaco</title>
+<desc id="d">Un sensor ultrasónico mide el nivel del tinaco, una ESP32 envía el dato por Wi-Fi y una página HTML muestra el nivel.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c6ee0"/></marker></defs>
+<rect width="640" height="480" fill="#eaf4ff"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#0d2a57" text-anchor="middle">
+<rect x="70" y="26" width="200" height="34" rx="8" fill="#1c6ee0"/><text x="170" y="49" fill="#fff" font-size="17">Sensor ultrasónico</text>
+<path d="M170 60v30" stroke="#1c6ee0" stroke-width="3" stroke-dasharray="6 5"/>
+<rect x="90" y="90" width="160" height="120" rx="14" fill="#fff" stroke="#0d2a57" stroke-width="3"/>
+<rect x="93" y="138" width="154" height="69" rx="11" fill="#6fb6f5"/><text x="170" y="180" font-size="18">Tinaco</text>
+<text x="450" y="54" font-size="17">Mide la distancia al agua</text>
+<path d="M170 212v38" stroke="#1c6ee0" stroke-width="3" marker-end="url(#a)"/>
+<rect x="70" y="256" width="200" height="56" rx="12" fill="#0d2a57"/><text x="170" y="291" fill="#fff">ESP32</text>
+<path d="M270 284h150" stroke="#1c6ee0" stroke-width="3" marker-end="url(#a)"/><text x="345" y="272" font-size="17">Wi-Fi</text>
+<rect x="424" y="236" width="180" height="150" rx="12" fill="#fff" stroke="#0d2a57" stroke-width="3"/>
+<rect x="424" y="236" width="180" height="26" rx="12" fill="#0d2a57"/><text x="514" y="256" fill="#fff" font-size="14">página HTML</text>
+<text x="514" y="298" font-size="16">Nivel del tinaco</text>
+<rect x="446" y="316" width="136" height="22" rx="11" fill="#d4ebff"/><rect x="446" y="316" width="92" height="22" rx="11" fill="#1c6ee0"/>
+<text x="320" y="440" font-size="16" fill="#3d5a85">Sensor, ESP32 y página web conectados por Wi-Fi</text>
+</g></svg>

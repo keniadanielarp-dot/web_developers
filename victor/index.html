@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Víctor Fabián Ramírez Gómez | Portafolio</title>
+<meta name="description" content="Portafolio de Víctor Fabián Ramírez Gómez, estudiante de Ingeniería en Sistemas: redes, hardware y desarrollo web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%E2%98%81%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="team_back" href="../">Volver al equipo Web Developers</a>
+<div class="sky" aria-hidden="true">
+  <div class="cloud" style="--t:8%;--s:1.3;--d:95s;--o:-20s;--x:12%"></div>
+  <div class="cloud" style="--t:24%;--s:.8;--d:130s;--o:-90s;--x:70%"></div>
+  <div class="cloud" style="--t:42%;--s:1.6;--d:110s;--o:-45s;--x:35%"></div>
+  <div class="cloud" style="--t:60%;--s:1;--d:150s;--o:-10s;--x:82%"></div>
+  <div class="cloud" style="--t:76%;--s:1.4;--d:120s;--o:-70s;--x:20%"></div>
+  <div class="cloud" style="--t:90%;--s:.9;--d:100s;--o:-55s;--x:55%"></div>
+</div>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#inicio">Víctor Ramírez</a>
+    <nav aria-label="Secciones">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#formacion">Formación</a>
+      <a href="#valores">Valores</a>
+      <a href="#pasatiempos">Pasatiempos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="panel hero">
+    <div>
+      <h1>Víctor Fabián Ramírez Gómez</h1>
+      <p class="role">Estudiante de Ingeniería en Sistemas | Redes, hardware y desarrollo web</p>
+      <p>Construyo soluciones que conectan sensores, redes y páginas web para resolver problemas cotidianos, con ESP32, Python y JavaScript.</p>
+      <div class="btns">
+        <a class="btn main" href="docs/CV-Victor-Fabian-Ramirez-Gomez.pdf" download>Descargar CV</a>
+        <a class="btn alt" href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <img class="photo" src="assets/img/foto-perfil.webp" alt="Foto de Víctor Fabián Ramírez Gómez">
+  </section>
+
+  <section class="panel" id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Soy estudiante de onceavo semestre de Ingeniería en Sistemas. Soy curioso y creativo, y necesito experimentar por mi cuenta para entender algo de verdad: me gusta abrir los equipos, conocer sus componentes, limpiarlos y ver cómo funcionan.</p>
+    <p>Me interesan las redes, el hardware y el mantenimiento de computadoras, y también he trabajado con programación, electrónica, microcontroladores y desarrollo web. Fuera del aula participé tres semestres en danza folclórica, desde 2021.</p>
+    <p>Busco un empleo estable en tecnología donde pueda seguir creciendo y, más adelante, quiero ser maestro de informática en secundaria para compartir lo que he aprendido.</p>
+  </section>
+
+  <section class="panel" id="proyectos">
+    <h2>Proyectos</h2>
+    <div class="list">
+      <article class="proj has-shot">
+        <header><h3>Monitoreo de plantas</h3><span class="status">En desarrollo</span></header>
+        <p>Vigila el estado de una planta combinando el color de sus hojas con la temperatura y la humedad del ambiente. Una ESP32 con sensor DHT22 entrega las lecturas por Wi-Fi, un servidor en Python las consulta cada 3 segundos y guarda una por minuto en un archivo CSV. El panel web analiza fotos y cámara en vivo, muestra el ambiente con consejos e incluye un historial.</p><figure class="shot"><img src="assets/img/panel-plantas.webp" alt="Panel web del monitoreo de plantas en la pestaña Ambiente: temperatura de 25.5 grados, humedad relativa de 58.6 por ciento y el aviso Ambiente adecuado" loading="lazy"><figcaption>Pestaña Ambiente del panel web (vista de demostración con datos simulados)</figcaption></figure>
+        <ul class="tags"><li>ESP32</li><li>DHT22</li><li>Arduino IDE</li><li>Python</li><li>HTML</li><li>JavaScript</li></ul>
+        <div class="links"><button class="btn main sm" type="button" data-open="modal-plantas">Ver arquitectura y retos</button></div>
+      </article>
+      <article class="proj has-shot">
+        <header><h3>Monitor de nivel de tinaco</h3></header>
+        <p>Mide cuánta agua queda en un tinaco. Un sensor ultrasónico detecta el nivel, una tarjeta ESP32 envía el dato por Wi-Fi y una página HTML lo muestra en pantalla.</p>
+        <figure class="shot"><img src="assets/img/tinaco-diagrama.svg" alt="Diagrama: un sensor ultrasónico mide el tinaco, la ESP32 envía el dato por Wi-Fi y una página HTML muestra el nivel" loading="lazy" width="640" height="480"><figcaption>Diagrama del sistema</figcaption></figure>
+        <ul class="tags"><li>ESP32</li><li>Sensor ultrasónico</li><li>Wi-Fi</li><li>HTML</li></ul>
+      </article>
+      <article class="proj has-shot">
+        <header><h3>Página web de ventas</h3></header>
+        <p>Participé en el desarrollo de un sitio web de ventas, donde practiqué la estructura y el diseño de una página pensada para clientes reales.</p>
+        <figure class="shot"><img src="assets/img/ventas-esquema.svg" alt="Esquema de un sitio de ventas con encabezado, banner principal y tres tarjetas de producto" loading="lazy" width="640" height="480"><figcaption>Esquema ilustrativo del sitio</figcaption></figure>
+        <ul class="tags"><li>Desarrollo web</li><li>HTML</li><li>CSS</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel" id="habilidades">
+    <h2>Habilidades y tecnologías</h2>
+    <div class="skills">
+      <div><h3>Programación</h3><ul class="tags"><li>C++ (Arduino)</li><li>Python</li><li>JavaScript</li></ul></div>
+      <div><h3>Desarrollo web</h3><ul class="tags"><li>HTML</li><li>CSS</li></ul></div>
+      <div><h3>Electrónica y hardware</h3><ul class="tags"><li>ESP32</li><li>Microcontroladores</li><li>Sensor ultrasónico</li><li>Sensor DHT22</li><li>Mantenimiento básico de equipo de cómputo</li></ul></div>
+      <div><h3>Redes</h3><ul class="tags"><li>Configuración de redes</li><li>Conexión Wi-Fi</li></ul></div>
+      <div><h3>Herramientas</h3><ul class="tags"><li>Arduino IDE</li><li>Excel</li><li>Word</li><li>PowerPoint</li><li>Office 365</li></ul></div>
+    </div>
+  </section>
+
+  <section class="panel edu" id="formacion">
+    <h2>Formación académica</h2>
+    <div class="edu-grid">
+      <div>
+        <h3>Ingeniería en Sistemas</h3>
+        <p class="meta">Instituto Tecnológico Superior de Irapuato. Cursando el onceavo semestre, con graduación estimada en 2027.</p>
+        <p>Mi formación me ha dado bases en redes informáticas, hardware, programación, electrónica, microcontroladores y desarrollo web.</p>
+        <p>Proyectos académicos: monitoreo de plantas, monitor de nivel de tinaco y página web de ventas.</p>
+      </div>
+      <figure class="campus">
+        <img src="assets/img/campus-itesi.webp" alt="Edificio del Instituto Tecnológico Superior de Irapuato bajo un cielo azul con nubes" loading="lazy">
+        <figcaption>Instituto Tecnológico Superior de Irapuato</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="panel" id="valores">
+    <h2>Mis valores</h2>
+    <dl class="values">
+      <div><dt>Aprender haciendo</dt><dd>No me basta con ver cómo funcionan las cosas: necesito probarlas y construirlas yo mismo.</dd></div>
+      <div><dt>Cumplir lo que prometo</dt><dd>Decepcionar a quien confía en mí es algo que quiero evitar, así que cuido mis compromisos.</dd></div>
+      <div><dt>Aprender de los errores</dt><dd>Equivocarse es parte de crecer, siempre que reconozca el error y mejore.</dd></div>
+      <div><dt>Esfuerzo constante y calma</dt><dd>Los resultados llegan paso a paso, y mantener la calma ayuda a resolver los problemas difíciles.</dd></div>
+    </dl>
+  </section>
+
+  <section class="panel" id="pasatiempos">
+    <h2>Fuera de la computadora</h2>
+    <dl class="values">
+      <div><dt>Música</dt><dd>Escucho de todo: pop en inglés, reguetón y lo que me encuentre en el camino.</dd></div>
+      <div><dt>Danza folclórica</dt><dd>Participé durante tres semestres, a partir de 2021, en las actividades culturales de mi escuela.<figure class="poster"><img src="assets/img/danza-folclorica.webp" alt="Pareja bailando danza folclórica mexicana en un escenario con luz azul: él con sombrero y traje de charro, ella con vestido verde y listones de colores" loading="lazy"></figure></dd></div>
+      <div><dt>Basquetbol</dt><dd>También estuve practicando basquetbol.<figure class="poster"><img src="assets/img/basquetbol.webp" alt="Dos jugadores saltando hacia un aro de basquetbol bajo un cielo azul con el sol detrás" loading="lazy"></figure></dd></div>
+      <div><dt>Videojuegos</dt><dd><ul class="tags"><li>Valorant</li><li>Marvel Rivals</li><li>GTA VI</li><li>Fortnite</li><li>Pokémon</li><li>Mario Kart</li><li>Spider-Man</li></ul></dd></div>
+      <div><dt>Películas de superhéroes</dt><dd>Me encantan, y soy team Iron Man. Estoy esperando con muchas ganas Avengers: Doomsday.</dd></div>
+    </dl>
+  </section>
+
+  <section class="panel contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Tienes una oportunidad, una duda o quieres platicar de tecnología? Escríbeme.</p>
+    <ul class="social">
+      <li><a href="mailto:fabian_gomez2@live.com.mx">fabian_gomez2@live.com.mx</a></li>
+    </ul>
+    <form class="form" id="form-contacto" novalidate>
+      <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" aria-describedby="e-nombre" required><small class="err" id="e-nombre" role="alert"></small></div>
+      <div class="field"><label for="f-correo">Correo electrónico</label><input id="f-correo" name="correo" type="email" autocomplete="email" aria-describedby="e-correo" required><small class="err" id="e-correo" role="alert"></small></div>
+      <div class="field"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" rows="5" aria-describedby="e-mensaje" required></textarea><small class="err" id="e-mensaje" role="alert"></small></div>
+      <button class="btn main" type="submit">Enviar mensaje</button>
+      <p class="estado" id="form-estado" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<dialog id="modal-plantas" aria-labelledby="modal-plantas-t">
+  <div class="modal">
+    <div class="modal-head"><h2 id="modal-plantas-t">Monitoreo de plantas</h2><button class="x" type="button" data-close aria-label="Cerrar ventana">×</button></div>
+    <p>Sistema que vigila una planta combinando el color de sus hojas con la temperatura y la humedad del ambiente. Está en desarrollo.</p>
+    <h3>Arquitectura del sistema</h3>
+    <ol>
+      <li><strong>Sensor:</strong> un DHT22, conectado al pin GPIO 4 de la ESP32, mide temperatura y humedad relativa.</li>
+      <li><strong>ESP32:</strong> programada con Arduino IDE y la librería DHT de Adafruit. Se conecta a una red Wi-Fi de 2.4 GHz y entrega las lecturas en formato JSON en la ruta /datos.</li>
+      <li><strong>Servidor en Python:</strong> consulta la ESP32 cada 3 segundos, guarda una lectura por minuto en un archivo lecturas.csv y sirve el panel en localhost:8000.</li>
+      <li><strong>Panel web (HTML y JavaScript):</strong> cuatro vistas: Por foto, En vivo, Ambiente e Historial.</li>
+    </ol>
+    <h3>Retos técnicos superados</h3>
+    <ul>
+      <li><strong>Cámara en vivo:</strong> no funcionaba sirviendo la página desde la ESP32. Al servirla desde el servidor en Python, con localhost, la cámara ya puede usarse.</li>
+      <li><strong>Conexión Wi-Fi:</strong> la ESP32 solo se conecta a redes de 2.4 GHz, así que hubo que configurarla en ese tipo de red.</li>
+      <li><strong>Estado de la hoja:</strong> se mide el color de la hoja (verde, amarillo o marrón) a partir de una foto y también con la cámara en tiempo real.</li>
+    </ul>
+    <h3>Resultados</h3>
+    <ul>
+      <li>Lecturas de temperatura y humedad actualizadas cada 3 segundos.</li>
+      <li>Registro automático de una lectura por minuto en un CSV que se abre con Excel.</li>
+      <li>Consejos para la planta según los valores del ambiente.</li>
+      <li>Historial de los análisis de color guardado en el navegador.</li>
+    </ul>
+  </div>
+</dialog>
+
+<footer><span>© 2026 Víctor Fabián Ramírez Gómez. Hecho con HTML, CSS y JavaScript.</span></footer>
+<script src="js/main.js" defer></script>
+</body>
+</html>
